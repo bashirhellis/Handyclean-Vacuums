@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>EcoSave Silicone Reusable Food Bags</title>
+<style>
+  /* Reset & base */
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0; padding:0; background:#f9f9f9; color:#333;
+  }
+  a {
+    text-decoration: none;
+    color: #27ae60;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  /* Container */
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  header {
+    background: #27ae60;
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+  }
+  /* Hero */
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin: 40px 0;
+    gap: 30px;
+  }
+  .hero img {
+    max-width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  }
+  .hero-text {
+    flex: 1 1 300px;
+  }
+  .hero-text h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #2c3e50;
+  }
+  .hero-text p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    line-height: 1.5;
+  }
+  .btn-primary {
+    background-color: #27ae60;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+  }
+  .btn-primary:hover {
+    background-color: #219150;
+  }
+
+  /* Features */
+  .features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 50px;
+    justify-content: space-around;
+  }
+  .feature {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 9px rgba(0,0,0,0.08);
+    flex: 1 1 250px;
+    text-align: center;
+  }
+  .feature h3 {
+    color: #27ae60;
+    margin-bottom: 10px;
+  }
+  .feature p {
+    color: #555;
+  }
+
+  /* Product Details */
+  .product-details {
+    background: white;
+    border-radius: 10px;
+    padding: 25px 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    margin-bottom: 50px;
+  }
+  .product-details h2 {
+    text-align: center;
+    color: #27ae60;
+    margin-bottom: 25px;
+  }
+  .product-details ul {
+    list-style-type: disc;
+    margin-left: 25px;
+    color: #444;
+  }
+  .product-details li {
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+  }
+
+  /* Reviews */
+  .reviews {
+    margin-bottom: 50px;
+  }
+  .reviews h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #27ae60;
+  }
+  .review {
+    background: white;
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+  }
+  .review p {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 10px;
+  }
+  .review .author {
+    font-weight: 600;
+    color: #2c3e50;
+  }
+
+  /* FAQ */
+  .faq {
+    background: white;
+    border-radius: 10px;
+    padding: 25px 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    margin-bottom: 50px;
+  }
+  .faq h2 {
+    color: #27ae60;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .faq-item {
+    margin-bottom: 15px;
+  }
+  .faq-item strong {
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  /* Order Section */
+  .order-section {
+    background: #27ae60;
+    color: white;
+    padding: 35px 25px;
+    border-radius: 10px;
+    text-align: center;
+  }
+  .order-section h2 {
+    margin-bottom: 20px;
+  }
+  .order-section form {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  .order-section input[type="text"],
+  .order-section input[type="email"],
+  .order-section input[type="number"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: none;
+    font-size: 1rem;
+  }
+  .order-section button {
+    background-color: #1f844a;
+    border: none;
+    padding: 14px 0;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-weight: 700;
+    color: white;
+  }
+  .order-section button:hover {
+    background-color: #196a3c;
+  }
+
+  /* Responsive */
+  @media (max-width: 700px) {
+    .hero {
+      flex-direction: column;
+    }
+    .features {
+      flex-direction: column;
+      gap: 18px;
+    }
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>EcoSave Silicone Reusable Food Bags</h1>
+</header>
+
+<div class="container">
+  <section class="hero" aria-label="Product introduction">
+    <img src="https://cdn.shopify.com/s/files/1/0260/1803/7054/products/silicone-food-bags-eco-save_600x600.png?v=1610078687" alt="EcoSave reusable silicone food bags" />
+    <div class="hero-text">
+      <h2>Save Money & The Planet — One Bag at a Time</h2>
+      <p>Say goodbye to disposable plastic bags! Our EcoSave silicone reusable food bags are perfect for storing snacks, freezing fruits, and packing lunches with zero waste.</p>
+      <button class="btn-primary" onclick="document.getElementById('order-form').scrollIntoView({behavior:'smooth'});">Buy Now</button>
+    </div>
+  </section>
+
+  <section class="features" aria-label="Key product features">
+    <div class="feature">
+      <h3>100% Food-Safe Silicone</h3>
+      <p>Safe for freezer, microwave, and dishwasher. BPA-free and non-toxic.</p>
+    </div>
+    <div class="feature">
+      <h3>Eco-Friendly & Reusable</h3>
+      <p>Reduce single-use plastic waste with durable, reusable bags.</p>
+    </div>
+    <div class="feature">
+      <h3>Leakproof Seal</h3>
+      <p>Secure airtight seal to keep food fresh and prevent spills.</p>
+    </div>
+  </section>
+
+  <section class="product-details" aria-label="Product details and benefits">
+    <h2>Why Choose EcoSave Bags?</h2>
+    <ul>
+      <li>Durable and long-lasting — saves you money over time</li>
+      <li>Multiple sizes included in each set</li>
+      <li>Easy to clean and dishwasher safe</li>
+      <li>Perfect for snacks, sandwiches, fruits, and leftovers</li>
+      <li>Compact and space-saving design</li>
+    </ul>
+  </section>
+
+  <section class="reviews" aria-label="Customer reviews">
+    <h2>What Our Customers Say</h2>
+    <div class="review">
+      <p>"I love how easy these bags are to clean and reuse. Great quality!"</p>
+      <div class="author">— Sarah M.</div>
+    </div>
+    <div class="review">
+      <p>"Finally, a product that actually helps reduce my plastic waste. Highly recommend."</p>
+      <div class="author">— James K.</div>
+    </div>
+    <div class="review">
+      <p>"Perfect for freezing fruit and storing snacks for my kids."</p>
+      <div class="author">— Emily R.</div>
+    </div>
+  </section>
+
+  <section class="faq" aria-label="Frequently asked questions">
+    <h2>FAQs</h2>
+    <div class="faq-item">
+      <strong>Are these bags microwave safe?</strong>
+      <p>Yes! They are safe for microwave use and freezer storage.</p>
+    </div>
+    <div class="faq-item">
+      <strong>How do I clean them?</strong>
+      <p>You can hand wash or put them in the dishwasher for easy cleaning.</p>
+    </div>
+    <div class="faq-item">
+      <strong>What sizes come in the set?</strong>
+      <p>Each set includes small, medium, and large silicone bags.</p>
+    </div>
+  </section>
+
+  <section class="order-section" aria-label="Order form">
+    <h2>Order Your EcoSave Set Today</h2>
+    <form id="order-form" onsubmit="submitOrder(event)">
+      <input type="text" id="name" name="name" placeholder="Full Name" required />
+      <input type="email" id="email" name="email" placeholder="Email Address" required />
+      <input type="number" id="quantity" name="quantity" placeholder="Quantity" min="1" value="1" required />
+      <button type="submit">Place Order</button>
+    </form>
+    <p id="order-message" role="alert" style="margin-top:15px;"></p>
+  </section>
+</div>
+
+<script>
+  function submitOrder(e) {
+    e.preventDefault();
+    const name = e.target.name.value.trim();
+    const email = e.target.email.value.trim();
+    const quantity = e.target.quantity.value;
+
+    if (!name || !email || quantity < 1) {
+      alert("Please fill all fields correctly.");
+      return;
+    }
+
+    // Simulate order submission - replace this with Shopify cart integration or backend call
+    document.getElementById('order-message').textContent = 
+      `Thanks for your order, ${name}! We'll contact you shortly at ${email}. Quantity: ${quantity}.`;
+
+    // Clear form
+    e.target.reset();
+  }
+</script>
+
+</body>
+</html>
